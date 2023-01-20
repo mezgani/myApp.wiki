@@ -38,4 +38,4 @@ vim config/database.yml\
 rail db:create\
 rail db:migrate\
 rail db:seed\
-/bin/dev&\
+/bin/dev&

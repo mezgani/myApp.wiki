@@ -14,9 +14,7 @@ RubyGems Environment:
      - ruby
      - x86_64-darwin-21
   - GEM PATHS:
-     - /Users/mezgani/.gem
      - /Users/mezgani/.gem/ruby/3.2.0
-     - /Users/mezgani/.rbenv/versions/3.2.0/lib/ruby/gems/3.2.0
   - GEM CONFIGURATION:
      - :update_sources => true
      - :verbose => true
@@ -25,21 +23,19 @@ RubyGems Environment:
   - REMOTE SOURCES:
      - https://rubygems.org/
   - SHELL PATH:
-     - /Users/mezgani/.rbenv/versions/3.2.0/bin
-     - /usr/local/Cellar/rbenv/1.2.0/libexec
      - /Users/mezgani/.rbenv/shims
-     - /Users/mezgani/.rbenv/shims
-     - /opt/local/bin
-     - /usr/local/sbin
-     - /usr/local/opt/ruby/bin
-     - /Users/mezgani/.rbenv/shims
-     - /Users/mezgani/.rbenv/bin
-     - /usr/local/opt/openjdk@8/bin
-     - /usr/local/opt/llvm/bin
-     - /usr/local/bin
      - /usr/bin
      - /bin
-     - /usr/sbin
-     - /sbin
-     - /Library/Apple/usr/bin
-     - /Applications/Wireshark.app/Contents/MacOS
+
+
+
+***
+
+git clone https://www.github.com/mezgani/myApp.git
+cd myApp
+bundle install
+vim config/database.yml
+rail db:create
+rail db:migrate
+rail db:seed
+/bin/dev&

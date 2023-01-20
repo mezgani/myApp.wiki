@@ -31,7 +31,7 @@ RubyGems Environment:
 
 ***
 
-git clone https://www.github.com/mezgani/myApp.git\
+git clone https://www.github.com/mezgani/myApp.git
 cd myApp\
 bundle install\
 vim config/database.yml\

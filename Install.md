@@ -1,1 +1,45 @@
 # Install
+
+RubyGems Environment:
+  - RUBYGEMS VERSION: 3.4.3
+  - RUBY VERSION: 3.2.0 (2022-12-25 patchlevel 0) [x86_64-darwin21]
+  - INSTALLATION DIRECTORY: /Users/mezgani/.gem
+  - USER INSTALLATION DIRECTORY: /Users/mezgani/.gem/ruby/3.2.0
+  - RUBY EXECUTABLE: /Users/mezgani/.rbenv/versions/3.2.0/bin/ruby
+  - GIT EXECUTABLE: /usr/bin/git
+  - EXECUTABLE DIRECTORY: /Users/mezgani/.gem/bin
+  - SPEC CACHE DIRECTORY: /Users/mezgani/.gem/specs
+  - SYSTEM CONFIGURATION DIRECTORY: /Users/mezgani/.rbenv/versions/3.2.0/etc
+  - RUBYGEMS PLATFORMS:
+     - ruby
+     - x86_64-darwin-21
+  - GEM PATHS:
+     - /Users/mezgani/.gem
+     - /Users/mezgani/.gem/ruby/3.2.0
+     - /Users/mezgani/.rbenv/versions/3.2.0/lib/ruby/gems/3.2.0
+  - GEM CONFIGURATION:
+     - :update_sources => true
+     - :verbose => true
+     - :backtrace => true
+     - :bulk_threshold => 1000
+  - REMOTE SOURCES:
+     - https://rubygems.org/
+  - SHELL PATH:
+     - /Users/mezgani/.rbenv/versions/3.2.0/bin
+     - /usr/local/Cellar/rbenv/1.2.0/libexec
+     - /Users/mezgani/.rbenv/shims
+     - /Users/mezgani/.rbenv/shims
+     - /opt/local/bin
+     - /usr/local/sbin
+     - /usr/local/opt/ruby/bin
+     - /Users/mezgani/.rbenv/shims
+     - /Users/mezgani/.rbenv/bin
+     - /usr/local/opt/openjdk@8/bin
+     - /usr/local/opt/llvm/bin
+     - /usr/local/bin
+     - /usr/bin
+     - /bin
+     - /usr/sbin
+     - /sbin
+     - /Library/Apple/usr/bin
+     - /Applications/Wireshark.app/Contents/MacOS
